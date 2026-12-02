@@ -91,12 +91,7 @@ This project uses an extractive summarization approach based on word frequency.
 
 - Words appearing frequently are assigned higher importance.
 - Sentences are scored based on the importance of their words.
-- Sentences with scores above the selected threshold are included in the summary.
-
-## Output
-The program generates a shorter version of the original Wikipedia article by selecting important sentences.
-
-Refer to the `screenshots/output.png` file for an example of the program output.
+- Sentences with scores above the selected threshold are included in the summary..
 
 ## Applications
 - News article summarization
