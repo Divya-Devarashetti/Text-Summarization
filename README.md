@@ -14,7 +14,7 @@ The main objective is to reduce lengthy articles into shorter summaries while pr
 - NLTK
 - BeautifulSoup
 - urllib
-- Jupyter Notebook / VS Code
+- Google Colab
 
 ## Python Libraries
 - `nltk` – Text processing and tokenization.
